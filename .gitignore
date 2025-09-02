@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.egg-info/
+
+# Airflow logs & data
+logs/
+*.db
+*.sqlite
+*.log
+
+# Docker
+*.pid
+*.sock
+*.swp
+.env
+
+# VS Code / PyCharm
+.vscode/
+.idea/
+
+# Data outputs
+data/*.csv
+
+# env
+env
